@@ -22,7 +22,7 @@ const translations = {
     "skip": "本文へ",
     "welcome": "東京・トロント・バルセロナ · 参加無料 · 初心者歓迎 · 18歳以上",
     "deadline": "第1回の申し込み締め切り：2027年3月1日",
-    "exhibitionTeaser": "選ばれた作品を、世界へ。2027年夏、東京とトロントで展示を計画中。",
+
     "waitlist": "ほかの地域にお住まいですか？ 今後の開催に向けたウェイティングリストにご登録ください。",
     "invitation": "誰かを知るきっかけが、一緒に何かをつくることだったら。",
     "invitationBody": "詩を書いたり、写真を撮ったり、ちょっと不思議な短編映画をつくったり。Lilies Clubは、二人をつなぐ創作デートの実験です。友情が芽生えるかもしれない。恋が始まるかもしれない。ただ、いい午後になるだけでも。アーティストを名乗る必要はありません。好奇心があれば、それで十分。",
@@ -44,7 +44,7 @@ const translations = {
     "skip": "Ir al contenido",
     "welcome": "Tokio · Toronto · Barcelona · Participación gratuita · Principiantes bienvenidos · Mayores de 18 años",
     "deadline": "Primera ronda: inscríbete hasta el 1 de marzo de 2027.",
-    "exhibitionTeaser": "Obras seleccionadas, compartidas con el mundo. Exposiciones previstas en Tokio y Toronto para el verano de 2027.",
+
     "waitlist": "¿Vives en otro lugar? Inscríbete en la lista de espera para futuras ciudades.",
     "invitation": "¿Y si conocer a alguien empezara por crear algo juntos?",
     "invitationBody": "Un poema. Una fotografía. Un cortometraje un poco extraño. Lilies Club reúne a dos personas para una cita creativa. Puede ser el comienzo de una amistad, de un romance o, simplemente, una buena tarde. No hace falta considerarse artista. Basta con tener curiosidad.",
@@ -78,7 +78,7 @@ const translations = {
     "skip": "Ves al contingut",
     "welcome": "Tòquio · Toronto · Barcelona · Participació gratuïta · Principiants benvinguts · Majors de 18 anys",
     "deadline": "Primera ronda: inscriu-t’hi fins a l’1 de març de 2027.",
-    "exhibitionTeaser": "Obres seleccionades, compartides amb el món. Exposicions previstes a Tòquio i Toronto per a l’estiu del 2027.",
+
     "waitlist": "Vius en un altre lloc? Apunta’t a la llista d’espera per a futures ciutats.",
     "invitation": "I si conèixer algú comencés per crear alguna cosa junts?",
     "invitationBody": "Un poema. Una fotografia. Un curtmetratge una mica estrany. Lilies Club reuneix dues persones per a una cita creativa. Pot ser el començament d’una amistat, d’un romanç o, simplement, una bona tarda. No cal considerar-se artista. N’hi ha prou amb tenir curiositat.",
@@ -104,6 +104,9 @@ const translations = {
     "a6": "La sol·licitud és per a l’equip organitzador, no un perfil públic. Només compartim les dades de contacte quan totes dues persones hi estan d’acord. Exposar, gravar i compartir la vostra història requereixen permisos independents. La participació és per a majors de 18 anys."
   }
 };
+translations.ja.applicationNote = '第1回の申し込み締め切り：2027年3月1日。2027年夏に展示を計画中。';
+translations.es.applicationNote = 'Primera ronda: inscríbete hasta el 1 de marzo de 2027. Exposiciones previstas para el verano de 2027.';
+translations.ca.applicationNote = 'Primera ronda: inscriu-t’hi fins a l’1 de març de 2027. Exposicions previstes per a l’estiu del 2027.';
 const elements = [...document.querySelectorAll('[data-i]')];
 const en = Object.fromEntries(elements.map(el => [el.dataset.i, el.innerHTML]));
 function setLanguage(language) {
