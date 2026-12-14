@@ -3,7 +3,7 @@ const FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSc3_VLrCbSNAV0RtIOHN-
 const translations = {
   "ja": {
     "q1": "友だちづくり？ それとも恋愛？",
-    "a1": "今回の出会いで求めるつながりを、フォームで「友情」か「恋愛」から一つ選んでください。同じ希望を持つ方をご紹介します。その後どんな関係になるかは、お二人次第です。",
+    "a1": "フォームで、希望するつながりを「友情」「恋愛」から選んでください。両方選んでもかまいません。希望が合う方をご紹介します。その後どんな関係になるかは、お二人次第です。",
     "q2": "創作の経験は必要ですか？",
     "a2": "必要ありません。初心者も、経験のある方も歓迎です。好奇心と、一緒に何かを試してみたい気持ちを持ってきてください。",
     "q3": "お金はかかりますか？",
@@ -53,7 +53,7 @@ const translations = {
     "footer": "Un experimento independiente para conocerse y crear. 2027.",
     "formNote": "El formulario está en inglés. Puedes traducirlo con tu navegador y responder en el idioma que prefieras.",
     "q1": "¿Amistad o algo romántico?",
-    "a1": "Elige una opción en el formulario según lo que busques en esta presentación: amistad o algo romántico. Te presentaremos a alguien que busque el mismo tipo de conexión. Lo que surja después depende de las dos personas.",
+    "a1": "Selecciona amistad, algo romántico o ambas opciones en el formulario. Te presentaremos a alguien que también esté abierto al mismo tipo de conexión. Lo que surja después depende de las dos personas.",
     "q2": "¿Tengo que ser artista?",
     "a2": "No. Tanto principiantes como personas con experiencia son bienvenidas. Trae curiosidad y ganas de probar algo juntos.",
     "q3": "¿Tiene algún coste?",
@@ -85,7 +85,7 @@ const translations = {
     "footer": "Un experiment independent per conèixer-se i crear. 2027.",
     "formNote": "El formulari és en anglès. El pots traduir amb el navegador i respondre en la llengua que prefereixis.",
     "q1": "Amistat o alguna cosa romàntica?",
-    "a1": "Tria una opció al formulari segons el que busquis en aquesta presentació: amistat o alguna cosa romàntica. Et presentarem algú que busqui el mateix tipus de connexió. El que sorgeixi després depèn de totes dues persones.",
+    "a1": "Selecciona amistat, alguna cosa romàntica o totes dues opcions al formulari. Et presentarem algú que també estigui obert al mateix tipus de connexió. El que sorgeixi després depèn de totes dues persones.",
     "q2": "Cal ser artista?",
     "a2": "No. Tant principiants com persones amb experiència són benvingudes. Porta curiositat i ganes de provar alguna cosa junts.",
     "q3": "Té algun cost?",
